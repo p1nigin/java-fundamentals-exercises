@@ -39,7 +39,7 @@ public class ExerciseIntroduction {
      * @return encoded message
      */
     public String encodeMessage(String message) {
-        return Base64.getEncoder().encodeToString(message.getBytes(StandardCharsets.UTF_8));
+        return Base64.getEncoder()
+                .encodeToString(message.getBytes(StandardCharsets.UTF_8));
     }
 }
-
